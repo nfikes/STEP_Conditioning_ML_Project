@@ -1,0 +1,139 @@
+[
+ {
+  "step": 1,
+  "name": "Repair",
+  "model": "LightGBM (9 one-vs-rest boosted-tree heads)",
+  "metric": "part handled fully right (health + fix)",
+  "score": 0.842,
+  "ci": [
+   0.82,
+   0.861
+  ],
+  "n": 1215,
+  "test": "locked 20 % test (twins)",
+  "harder": null,
+  "harder_label": null
+ },
+ {
+  "step": 2,
+  "name": "Identity",
+  "model": "Histogram Gradient Boosting heads + Extremely Randomized Trees part-number tagger + library lookup",
+  "metric": "category + package + maker + MPN all right",
+  "score": 0.761,
+  "ci": [
+   0.737,
+   0.783
+  ],
+  "n": 1345,
+  "test": "locked 20 % test",
+  "harder": 0.514,
+  "harder_label": "vendor files only (n = 360)"
+ },
+ {
+  "step": 3,
+  "name": "Z-Sit",
+  "model": "Listwise ranker neural net + Random Forest unit head",
+  "metric": "up axis within 1 deg and seat within 0.05 mm",
+  "score": 0.83,
+  "ci": [
+   0.808,
+   0.85
+  ],
+  "n": 1254,
+  "test": "locked 20 % test (twins)",
+  "harder": 0.695,
+  "harder_label": "part families never seen"
+ },
+ {
+  "step": 4,
+  "name": "Pins",
+  "model": "Extremely Randomized Trees face model + Histogram Gradient Boosting heads",
+  "metric": "every pin of the part exactly right",
+  "score": 0.856,
+  "ci": null,
+  "n": null,
+  "test": "part-grouped 5-fold CV",
+  "harder": 0.668,
+  "harder_label": "part families never seen",
+  "extra": "locked test 0.615 (n = 634); 95 % right when the model says it is sure (46 % of parts)"
+ },
+ {
+  "step": 5,
+  "name": "Front",
+  "model": "Histogram Gradient Boosting side ranker",
+  "metric": "front side right",
+  "score": 0.915,
+  "ci": [
+   0.899,
+   0.929
+  ],
+  "n": 1334,
+  "test": "locked 20 % test",
+  "harder": 0.686,
+  "harder_label": "spun copies (n = 1,819)"
+ },
+ {
+  "step": 6,
+  "name": "Separate",
+  "model": "Histogram Gradient Boosting method selector + rule verifier",
+  "metric": "first chosen method right (success@1)",
+  "score": 0.627,
+  "ci": null,
+  "n": 2164,
+  "test": "family-held-out 5-fold CV",
+  "harder": null,
+  "harder_label": null
+ },
+ {
+  "step": 7,
+  "name": "Hitboxes",
+  "model": "rules (convex hull of each pin)",
+  "metric": "hitbox closed, valid and holds its pin",
+  "score": 1.0,
+  "ci": null,
+  "n": 73407,
+  "test": "rule check, every pin of 2,164 parts (not a held-out score)",
+  "harder": null,
+  "harder_label": null
+ },
+ {
+  "step": 8,
+  "name": "Pin functions",
+  "model": "rules (symbol / library / family cascade; Full Auto copies functions along nets)",
+  "metric": "not scored (rules)",
+  "score": null,
+  "ci": null,
+  "n": null,
+  "test": "-",
+  "harder": null,
+  "harder_label": null
+ },
+ {
+  "step": 9,
+  "name": "Footprint",
+  "model": "rules (pads cut at the board plane + IPC-7351B land patterns)",
+  "metric": "footprint matches the KiCad footprint exactly",
+  "score": 0.344,
+  "ci": [
+   0.306,
+   0.385
+  ],
+  "n": 552,
+  "test": "benchmark vs KiCad footprints (not held-out)",
+  "harder": null,
+  "harder_label": null
+ },
+ {
+  "step": 10,
+  "name": "Color",
+  "model": "Sparse 3D U-Net + face graph + GRU, GAN fine-tuned, logistic-regression metal combiner",
+  "metric": "metal vs non-metal per face",
+  "score": 0.821,
+  "ci": null,
+  "n": 5086,
+  "test": "pooled 5-fold CV, vendor parts",
+  "harder": 0.751,
+  "harder_label": "other sources (n = 1,270)",
+  "extra": "looks uncolored 0.055; plausible body color 0.981; exact color (37 classes) 0.312"
+ }
+]

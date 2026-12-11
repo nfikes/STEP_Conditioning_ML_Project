@@ -1,0 +1,2009 @@
+{
+ "arch": {
+  "d": 256,
+  "layers": 8,
+  "heads": 8,
+  "rdim": 281,
+  "rver": 2,
+  "drop": 0.1,
+  "sdepth": 0.1,
+  "zfilm": true,
+  "edge": true,
+  "xnoise": 0.05,
+  "kind": "vox",
+  "face_heads": true,
+  "vret": true,
+  "src": true,
+  "vch": [
+   16,
+   32,
+   64,
+   128
+  ],
+  "vdrop": 0.1,
+  "vsdepth": 0.2
+ },
+ "phase1_steps": 4400,
+ "phase2_steps": 1000,
+ "networks": {
+  "generator": [
+   {
+    "tensor": "pal_rgb",
+    "shape": [
+     45,
+     3
+    ],
+    "count": 135
+   },
+   {
+    "tensor": "pal_lab",
+    "shape": [
+     45,
+     3
+    ],
+    "count": 135
+   },
+   {
+    "tensor": "cat_emb.weight",
+    "shape": [
+     6,
+     32
+    ],
+    "count": 192
+   },
+   {
+    "tensor": "src_emb.weight",
+    "shape": [
+     5,
+     32
+    ],
+    "count": 160
+   },
+   {
+    "tensor": "sub_emb.weight",
+    "shape": [
+     19,
+     32
+    ],
+    "count": 608
+   },
+   {
+    "tensor": "fproj.weight",
+    "shape": [
+     48,
+     353
+    ],
+    "count": 16944
+   },
+   {
+    "tensor": "fproj.bias",
+    "shape": [
+     48
+    ],
+    "count": 48
+   },
+   {
+    "tensor": "pemb.weight",
+    "shape": [
+     45,
+     16
+    ],
+    "count": 720
+   },
+   {
+    "tensor": "remb.weight",
+    "shape": [
+     45,
+     7
+    ],
+    "count": 315
+   },
+   {
+    "tensor": "unet.inp.w",
+    "shape": [
+     27,
+     91,
+     16
+    ],
+    "count": 39312
+   },
+   {
+    "tensor": "unet.inp.b",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.film.0.weight",
+    "shape": [
+     32,
+     32
+    ],
+    "count": 1024
+   },
+   {
+    "tensor": "unet.film.0.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.film.1.weight",
+    "shape": [
+     64,
+     32
+    ],
+    "count": 2048
+   },
+   {
+    "tensor": "unet.film.1.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.film.2.weight",
+    "shape": [
+     128,
+     32
+    ],
+    "count": 4096
+   },
+   {
+    "tensor": "unet.film.2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.film.3.weight",
+    "shape": [
+     256,
+     32
+    ],
+    "count": 8192
+   },
+   {
+    "tensor": "unet.film.3.bias",
+    "shape": [
+     256
+    ],
+    "count": 256
+   },
+   {
+    "tensor": "unet.enc.0.c1.w",
+    "shape": [
+     27,
+     16,
+     16
+    ],
+    "count": 6912
+   },
+   {
+    "tensor": "unet.enc.0.c1.b",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.enc.0.c2.w",
+    "shape": [
+     27,
+     16,
+     16
+    ],
+    "count": 6912
+   },
+   {
+    "tensor": "unet.enc.0.c2.b",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.enc.0.n1.weight",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.enc.0.n1.bias",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.enc.0.n2.weight",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.enc.0.n2.bias",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.enc.1.c1.w",
+    "shape": [
+     27,
+     32,
+     32
+    ],
+    "count": 27648
+   },
+   {
+    "tensor": "unet.enc.1.c1.b",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.enc.1.c2.w",
+    "shape": [
+     27,
+     32,
+     32
+    ],
+    "count": 27648
+   },
+   {
+    "tensor": "unet.enc.1.c2.b",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.enc.1.n1.weight",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.enc.1.n1.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.enc.1.n2.weight",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.enc.1.n2.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.enc.2.c1.w",
+    "shape": [
+     27,
+     64,
+     64
+    ],
+    "count": 110592
+   },
+   {
+    "tensor": "unet.enc.2.c1.b",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.enc.2.c2.w",
+    "shape": [
+     27,
+     64,
+     64
+    ],
+    "count": 110592
+   },
+   {
+    "tensor": "unet.enc.2.c2.b",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.enc.2.n1.weight",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.enc.2.n1.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.enc.2.n2.weight",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.enc.2.n2.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.enc.3.c1.w",
+    "shape": [
+     27,
+     128,
+     128
+    ],
+    "count": 442368
+   },
+   {
+    "tensor": "unet.enc.3.c1.b",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.enc.3.c2.w",
+    "shape": [
+     27,
+     128,
+     128
+    ],
+    "count": 442368
+   },
+   {
+    "tensor": "unet.enc.3.c2.b",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.enc.3.n1.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.enc.3.n1.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.enc.3.n2.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.enc.3.n2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.down.0.w",
+    "shape": [
+     8,
+     16,
+     32
+    ],
+    "count": 4096
+   },
+   {
+    "tensor": "unet.down.0.n.weight",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.down.0.n.bias",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.down.1.w",
+    "shape": [
+     8,
+     32,
+     64
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "unet.down.1.n.weight",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.down.1.n.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.down.2.w",
+    "shape": [
+     8,
+     64,
+     128
+    ],
+    "count": 65536
+   },
+   {
+    "tensor": "unet.down.2.n.weight",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.down.2.n.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.up.0.w",
+    "shape": [
+     8,
+     32,
+     16
+    ],
+    "count": 4096
+   },
+   {
+    "tensor": "unet.up.0.n.weight",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.up.0.n.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.up.1.w",
+    "shape": [
+     8,
+     64,
+     32
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "unet.up.1.n.weight",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.up.1.n.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.up.2.w",
+    "shape": [
+     8,
+     128,
+     64
+    ],
+    "count": 65536
+   },
+   {
+    "tensor": "unet.up.2.n.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.up.2.n.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.dec.0.c1.w",
+    "shape": [
+     27,
+     16,
+     16
+    ],
+    "count": 6912
+   },
+   {
+    "tensor": "unet.dec.0.c1.b",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.dec.0.c2.w",
+    "shape": [
+     27,
+     16,
+     16
+    ],
+    "count": 6912
+   },
+   {
+    "tensor": "unet.dec.0.c2.b",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.dec.0.n1.weight",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.dec.0.n1.bias",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.dec.0.n2.weight",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.dec.0.n2.bias",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "unet.dec.1.c1.w",
+    "shape": [
+     27,
+     32,
+     32
+    ],
+    "count": 27648
+   },
+   {
+    "tensor": "unet.dec.1.c1.b",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.dec.1.c2.w",
+    "shape": [
+     27,
+     32,
+     32
+    ],
+    "count": 27648
+   },
+   {
+    "tensor": "unet.dec.1.c2.b",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.dec.1.n1.weight",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.dec.1.n1.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.dec.1.n2.weight",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.dec.1.n2.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "unet.dec.2.c1.w",
+    "shape": [
+     27,
+     64,
+     64
+    ],
+    "count": 110592
+   },
+   {
+    "tensor": "unet.dec.2.c1.b",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.dec.2.c2.w",
+    "shape": [
+     27,
+     64,
+     64
+    ],
+    "count": 110592
+   },
+   {
+    "tensor": "unet.dec.2.c2.b",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.dec.2.n1.weight",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.dec.2.n1.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.dec.2.n2.weight",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.dec.2.n2.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "unet.mid.c1.w",
+    "shape": [
+     27,
+     128,
+     128
+    ],
+    "count": 442368
+   },
+   {
+    "tensor": "unet.mid.c1.b",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.mid.c2.w",
+    "shape": [
+     27,
+     128,
+     128
+    ],
+    "count": 442368
+   },
+   {
+    "tensor": "unet.mid.c2.b",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.mid.n1.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.mid.n1.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.mid.n2.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.mid.n2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.pos.weight",
+    "shape": [
+     128,
+     36
+    ],
+    "count": 4608
+   },
+   {
+    "tensor": "unet.pos.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.ctok.weight",
+    "shape": [
+     128,
+     32
+    ],
+    "count": 4096
+   },
+   {
+    "tensor": "unet.ctok.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.0.self_attn.in_proj_weight",
+    "shape": [
+     384,
+     128
+    ],
+    "count": 49152
+   },
+   {
+    "tensor": "unet.attn.0.self_attn.in_proj_bias",
+    "shape": [
+     384
+    ],
+    "count": 384
+   },
+   {
+    "tensor": "unet.attn.0.self_attn.out_proj.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "unet.attn.0.self_attn.out_proj.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.0.linear1.weight",
+    "shape": [
+     256,
+     128
+    ],
+    "count": 32768
+   },
+   {
+    "tensor": "unet.attn.0.linear1.bias",
+    "shape": [
+     256
+    ],
+    "count": 256
+   },
+   {
+    "tensor": "unet.attn.0.linear2.weight",
+    "shape": [
+     128,
+     256
+    ],
+    "count": 32768
+   },
+   {
+    "tensor": "unet.attn.0.linear2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.0.norm1.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.0.norm1.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.0.norm2.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.0.norm2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.1.self_attn.in_proj_weight",
+    "shape": [
+     384,
+     128
+    ],
+    "count": 49152
+   },
+   {
+    "tensor": "unet.attn.1.self_attn.in_proj_bias",
+    "shape": [
+     384
+    ],
+    "count": 384
+   },
+   {
+    "tensor": "unet.attn.1.self_attn.out_proj.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "unet.attn.1.self_attn.out_proj.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.1.linear1.weight",
+    "shape": [
+     256,
+     128
+    ],
+    "count": 32768
+   },
+   {
+    "tensor": "unet.attn.1.linear1.bias",
+    "shape": [
+     256
+    ],
+    "count": 256
+   },
+   {
+    "tensor": "unet.attn.1.linear2.weight",
+    "shape": [
+     128,
+     256
+    ],
+    "count": 32768
+   },
+   {
+    "tensor": "unet.attn.1.linear2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.1.norm1.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.1.norm1.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.1.norm2.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "unet.attn.1.norm2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vz.weight",
+    "shape": [
+     16,
+     16
+    ],
+    "count": 256
+   },
+   {
+    "tensor": "vz.bias",
+    "shape": [
+     16
+    ],
+    "count": 16
+   },
+   {
+    "tensor": "zmlp.0.weight",
+    "shape": [
+     128,
+     32
+    ],
+    "count": 4096
+   },
+   {
+    "tensor": "zmlp.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "zmlp.2.weight",
+    "shape": [
+     256,
+     128
+    ],
+    "count": 32768
+   },
+   {
+    "tensor": "zmlp.2.bias",
+    "shape": [
+     256
+    ],
+    "count": 256
+   },
+   {
+    "tensor": "pair.0.weight",
+    "shape": [
+     64,
+     65
+    ],
+    "count": 4160
+   },
+   {
+    "tensor": "pair.0.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "pair.2.weight",
+    "shape": [
+     64,
+     64
+    ],
+    "count": 4096
+   },
+   {
+    "tensor": "pair.2.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "role_head.0.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "role_head.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "role_head.2.weight",
+    "shape": [
+     8,
+     128
+    ],
+    "count": 1024
+   },
+   {
+    "tensor": "role_head.2.bias",
+    "shape": [
+     8
+    ],
+    "count": 8
+   },
+   {
+    "tensor": "pal_head.0.weight",
+    "shape": [
+     128,
+     136
+    ],
+    "count": 17408
+   },
+   {
+    "tensor": "pal_head.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "pal_head.2.weight",
+    "shape": [
+     45,
+     128
+    ],
+    "count": 5760
+   },
+   {
+    "tensor": "pal_head.2.bias",
+    "shape": [
+     45
+    ],
+    "count": 45
+   },
+   {
+    "tensor": "metal_head.0.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "metal_head.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "metal_head.2.weight",
+    "shape": [
+     2,
+     128
+    ],
+    "count": 256
+   },
+   {
+    "tensor": "metal_head.2.bias",
+    "shape": [
+     2
+    ],
+    "count": 2
+   },
+   {
+    "tensor": "vox_head.weight",
+    "shape": [
+     45,
+     16
+    ],
+    "count": 720
+   },
+   {
+    "tensor": "vox_head.bias",
+    "shape": [
+     45
+    ],
+    "count": 45
+   },
+   {
+    "tensor": "face.0.weight",
+    "shape": [
+     128,
+     160
+    ],
+    "count": 20480
+   },
+   {
+    "tensor": "face.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "face.2.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "face.2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "einp.0.weight",
+    "shape": [
+     32,
+     5
+    ],
+    "count": 160
+   },
+   {
+    "tensor": "einp.0.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "einp.2.weight",
+    "shape": [
+     32,
+     32
+    ],
+    "count": 1024
+   },
+   {
+    "tensor": "einp.2.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "fgraph.0.msg.0.weight",
+    "shape": [
+     128,
+     160
+    ],
+    "count": 20480
+   },
+   {
+    "tensor": "fgraph.0.msg.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.0.msg.2.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "fgraph.0.msg.2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.0.upd.0.weight",
+    "shape": [
+     128,
+     256
+    ],
+    "count": 32768
+   },
+   {
+    "tensor": "fgraph.0.upd.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.0.upd.2.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "fgraph.0.upd.2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.0.eupd.0.weight",
+    "shape": [
+     32,
+     288
+    ],
+    "count": 9216
+   },
+   {
+    "tensor": "fgraph.0.eupd.0.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "fgraph.0.eupd.2.weight",
+    "shape": [
+     32,
+     32
+    ],
+    "count": 1024
+   },
+   {
+    "tensor": "fgraph.0.eupd.2.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "fgraph.0.ln.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.0.ln.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.0.lne.weight",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "fgraph.0.lne.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "fgraph.1.msg.0.weight",
+    "shape": [
+     128,
+     160
+    ],
+    "count": 20480
+   },
+   {
+    "tensor": "fgraph.1.msg.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.1.msg.2.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "fgraph.1.msg.2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.1.upd.0.weight",
+    "shape": [
+     128,
+     256
+    ],
+    "count": 32768
+   },
+   {
+    "tensor": "fgraph.1.upd.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.1.upd.2.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "fgraph.1.upd.2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.1.eupd.0.weight",
+    "shape": [
+     32,
+     288
+    ],
+    "count": 9216
+   },
+   {
+    "tensor": "fgraph.1.eupd.0.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "fgraph.1.eupd.2.weight",
+    "shape": [
+     32,
+     32
+    ],
+    "count": 1024
+   },
+   {
+    "tensor": "fgraph.1.eupd.2.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "fgraph.1.ln.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.1.ln.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "fgraph.1.lne.weight",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "fgraph.1.lne.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "gru.weight_ih",
+    "shape": [
+     384,
+     128
+    ],
+    "count": 49152
+   },
+   {
+    "tensor": "gru.weight_hh",
+    "shape": [
+     384,
+     128
+    ],
+    "count": 49152
+   },
+   {
+    "tensor": "gru.bias_ih",
+    "shape": [
+     384
+    ],
+    "count": 384
+   },
+   {
+    "tensor": "gru.bias_hh",
+    "shape": [
+     384
+    ],
+    "count": 384
+   },
+   {
+    "tensor": "edge_head.0.weight",
+    "shape": [
+     128,
+     260
+    ],
+    "count": 33280
+   },
+   {
+    "tensor": "edge_head.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "edge_head.2.weight",
+    "shape": [
+     1,
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "edge_head.2.bias",
+    "shape": [
+     1
+    ],
+    "count": 1
+   }
+  ],
+  "discriminator": [
+   {
+    "tensor": "vox.pal_lab",
+    "shape": [
+     45,
+     3
+    ],
+    "count": 135
+   },
+   {
+    "tensor": "vox.inp.lin.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "vox.inp.lin.parametrizations.weight.original",
+    "shape": [
+     32,
+     1431
+    ],
+    "count": 45792
+   },
+   {
+    "tensor": "vox.inp.lin.parametrizations.weight.0._u",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "vox.inp.lin.parametrizations.weight.0._v",
+    "shape": [
+     1431
+    ],
+    "count": 1431
+   },
+   {
+    "tensor": "vox.conv.0.0.lin.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "vox.conv.0.0.lin.parametrizations.weight.original",
+    "shape": [
+     32,
+     864
+    ],
+    "count": 27648
+   },
+   {
+    "tensor": "vox.conv.0.0.lin.parametrizations.weight.0._u",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "vox.conv.0.0.lin.parametrizations.weight.0._v",
+    "shape": [
+     864
+    ],
+    "count": 864
+   },
+   {
+    "tensor": "vox.conv.0.1.lin.bias",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "vox.conv.0.1.lin.parametrizations.weight.original",
+    "shape": [
+     32,
+     864
+    ],
+    "count": 27648
+   },
+   {
+    "tensor": "vox.conv.0.1.lin.parametrizations.weight.0._u",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "vox.conv.0.1.lin.parametrizations.weight.0._v",
+    "shape": [
+     864
+    ],
+    "count": 864
+   },
+   {
+    "tensor": "vox.conv.1.0.lin.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "vox.conv.1.0.lin.parametrizations.weight.original",
+    "shape": [
+     64,
+     1728
+    ],
+    "count": 110592
+   },
+   {
+    "tensor": "vox.conv.1.0.lin.parametrizations.weight.0._u",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "vox.conv.1.0.lin.parametrizations.weight.0._v",
+    "shape": [
+     1728
+    ],
+    "count": 1728
+   },
+   {
+    "tensor": "vox.conv.1.1.lin.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "vox.conv.1.1.lin.parametrizations.weight.original",
+    "shape": [
+     64,
+     1728
+    ],
+    "count": 110592
+   },
+   {
+    "tensor": "vox.conv.1.1.lin.parametrizations.weight.0._u",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "vox.conv.1.1.lin.parametrizations.weight.0._v",
+    "shape": [
+     1728
+    ],
+    "count": 1728
+   },
+   {
+    "tensor": "vox.conv.2.0.lin.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.conv.2.0.lin.parametrizations.weight.original",
+    "shape": [
+     128,
+     3456
+    ],
+    "count": 442368
+   },
+   {
+    "tensor": "vox.conv.2.0.lin.parametrizations.weight.0._u",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.conv.2.0.lin.parametrizations.weight.0._v",
+    "shape": [
+     3456
+    ],
+    "count": 3456
+   },
+   {
+    "tensor": "vox.conv.2.1.lin.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.conv.2.1.lin.parametrizations.weight.original",
+    "shape": [
+     128,
+     3456
+    ],
+    "count": 442368
+   },
+   {
+    "tensor": "vox.conv.2.1.lin.parametrizations.weight.0._u",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.conv.2.1.lin.parametrizations.weight.0._v",
+    "shape": [
+     3456
+    ],
+    "count": 3456
+   },
+   {
+    "tensor": "vox.down.0.lin.bias",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "vox.down.0.lin.parametrizations.weight.original",
+    "shape": [
+     64,
+     256
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "vox.down.0.lin.parametrizations.weight.0._u",
+    "shape": [
+     64
+    ],
+    "count": 64
+   },
+   {
+    "tensor": "vox.down.0.lin.parametrizations.weight.0._v",
+    "shape": [
+     256
+    ],
+    "count": 256
+   },
+   {
+    "tensor": "vox.down.1.lin.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.down.1.lin.parametrizations.weight.original",
+    "shape": [
+     128,
+     512
+    ],
+    "count": 65536
+   },
+   {
+    "tensor": "vox.down.1.lin.parametrizations.weight.0._u",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.down.1.lin.parametrizations.weight.0._v",
+    "shape": [
+     512
+    ],
+    "count": 512
+   },
+   {
+    "tensor": "vox.patch.bias",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "tensor": "vox.patch.parametrizations.weight.original",
+    "shape": [
+     1,
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "vox.patch.parametrizations.weight.0._u",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "tensor": "vox.patch.parametrizations.weight.0._v",
+    "shape": [
+     32
+    ],
+    "count": 32
+   },
+   {
+    "tensor": "vox.pos.weight",
+    "shape": [
+     128,
+     36
+    ],
+    "count": 4608
+   },
+   {
+    "tensor": "vox.pos.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.attn.self_attn.in_proj_weight",
+    "shape": [
+     384,
+     128
+    ],
+    "count": 49152
+   },
+   {
+    "tensor": "vox.attn.self_attn.in_proj_bias",
+    "shape": [
+     384
+    ],
+    "count": 384
+   },
+   {
+    "tensor": "vox.attn.self_attn.out_proj.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "vox.attn.self_attn.out_proj.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.attn.linear1.weight",
+    "shape": [
+     256,
+     128
+    ],
+    "count": 32768
+   },
+   {
+    "tensor": "vox.attn.linear1.bias",
+    "shape": [
+     256
+    ],
+    "count": 256
+   },
+   {
+    "tensor": "vox.attn.linear2.weight",
+    "shape": [
+     128,
+     256
+    ],
+    "count": 32768
+   },
+   {
+    "tensor": "vox.attn.linear2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.attn.norm1.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.attn.norm1.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.attn.norm2.weight",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.attn.norm2.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.phi.0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.phi.0.parametrizations.weight.original",
+    "shape": [
+     128,
+     320
+    ],
+    "count": 40960
+   },
+   {
+    "tensor": "vox.phi.0.parametrizations.weight.0._u",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.phi.0.parametrizations.weight.0._v",
+    "shape": [
+     320
+    ],
+    "count": 320
+   },
+   {
+    "tensor": "vox.out.bias",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "tensor": "vox.out.parametrizations.weight.original",
+    "shape": [
+     1,
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.out.parametrizations.weight.0._u",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "tensor": "vox.out.parametrizations.weight.0._v",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "vox.proj.weight",
+    "shape": [
+     6,
+     128
+    ],
+    "count": 768
+   }
+  ]
+ },
+ "metal_stacker": "LogisticRegression"
+}

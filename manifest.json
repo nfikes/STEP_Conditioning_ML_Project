@@ -1,0 +1,95 @@
+{
+ "examples": [
+  {
+   "stem": "CP_Radial_D8.0mm_P2.50mm",
+   "label": "CP radial 8 mm",
+   "shows_step": 1
+  },
+  {
+   "stem": "Everlight_ITR9608-F",
+   "label": "Everlight ITR9608-F",
+   "shows_step": 2
+  },
+  {
+   "stem": "TO-3P-3_Vertical",
+   "label": "TO-3P vertical",
+   "shows_step": 3
+  },
+  {
+   "stem": "LQFP-36_7x7mm_P0.65mm",
+   "label": "LQFP-36",
+   "shows_step": 4
+  },
+  {
+   "stem": "USB_A_CNCTech_1001-011-01101_Horizontal",
+   "label": "USB-A CNC Tech",
+   "shows_step": 5
+  },
+  {
+   "stem": "DIP-18_W7.62mm",
+   "label": "DIP-18",
+   "shows_step": 6
+  },
+  {
+   "stem": "NXP_VFBGA-42_2.6x3mm_Layout6x7_P0.4mm",
+   "label": "BGA-42 (NXP)",
+   "shows_step": 7
+  },
+  {
+   "stem": "LED_Rectangular_W7.62mm_H4.55mm_P5.08mm_R3",
+   "label": "LED rectangular",
+   "shows_step": 8
+  },
+  {
+   "stem": "SSOP-8_3.95x5.21x3.27mm_P1.27mm",
+   "label": "SSOP-8",
+   "shows_step": 9
+  },
+  {
+   "stem": "SOT-23-5",
+   "label": "SOT-23-5",
+   "shows_step": 10
+  }
+ ],
+ "files": [
+  "models/blank/CP_Radial_D8.0mm_P2.50mm.step",
+  "models/blank/DIP-18_W7.62mm.step",
+  "models/blank/Everlight_ITR9608-F.step",
+  "models/blank/LED_Rectangular_W7.62mm_H4.55mm_P5.08mm_R3.step",
+  "models/blank/LQFP-36_7x7mm_P0.65mm.step",
+  "models/blank/NXP_VFBGA-42_2.6x3mm_Layout6x7_P0.4mm.step",
+  "models/blank/SOT-23-5.step",
+  "models/blank/SSOP-8_3.95x5.21x3.27mm_P1.27mm.step",
+  "models/blank/TO-3P-3_Vertical.step",
+  "models/blank/USB_A_CNCTech_1001-011-01101_Horizontal.step",
+  "results/bakeoff.json",
+  "results/final_scores.json",
+  "steps/CP_Radial_D8.0mm_P2.50mm.json",
+  "steps/CP_Radial_D8.0mm_P2.50mm.npz",
+  "steps/DIP-18_W7.62mm.json",
+  "steps/DIP-18_W7.62mm.npz",
+  "steps/Everlight_ITR9608-F.json",
+  "steps/Everlight_ITR9608-F.npz",
+  "steps/LED_Rectangular_W7.62mm_H4.55mm_P5.08mm_R3.json",
+  "steps/LED_Rectangular_W7.62mm_H4.55mm_P5.08mm_R3.npz",
+  "steps/LQFP-36_7x7mm_P0.65mm.json",
+  "steps/LQFP-36_7x7mm_P0.65mm.npz",
+  "steps/NXP_VFBGA-42_2.6x3mm_Layout6x7_P0.4mm.json",
+  "steps/NXP_VFBGA-42_2.6x3mm_Layout6x7_P0.4mm.npz",
+  "steps/SOT-23-5.json",
+  "steps/SOT-23-5.npz",
+  "steps/SSOP-8_3.95x5.21x3.27mm_P1.27mm.json",
+  "steps/SSOP-8_3.95x5.21x3.27mm_P1.27mm.npz",
+  "steps/TO-3P-3_Vertical.json",
+  "steps/TO-3P-3_Vertical.npz",
+  "steps/USB_A_CNCTech_1001-011-01101_Horizontal.json",
+  "steps/USB_A_CNCTech_1001-011-01101_Horizontal.npz",
+  "topologies/step01.json",
+  "topologies/step02.json",
+  "topologies/step03.json",
+  "topologies/step04.json",
+  "topologies/step05.json",
+  "topologies/step06.json",
+  "topologies/step10.json"
+ ]
+}

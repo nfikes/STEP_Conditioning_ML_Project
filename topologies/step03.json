@@ -1,0 +1,155 @@
+{
+ "estimators": [
+  {
+   "role": "up",
+   "algorithm": "ListRanker (listwise softmax MLP)",
+   "input_dim": 30,
+   "hyperparameters": {
+    "hidden": 128,
+    "epochs": 50,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.1
+   },
+   "layers": "Sequential(\n  (0): Linear(in_features=30, out_features=128, bias=True)\n  (1): ReLU()\n  (2): Dropout(p=0.1, inplace=False)\n  (3): Linear(in_features=128, out_features=128, bias=True)\n  (4): ReLU()\n  (5): Dropout(p=0.1, inplace=False)\n  (6): Linear(in_features=128, out_features=1, bias=True)\n)"
+  },
+  {
+   "role": "level",
+   "algorithm": "ListRanker (listwise softmax MLP)",
+   "input_dim": 11,
+   "hyperparameters": {
+    "hidden": 128,
+    "epochs": 50,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.1
+   },
+   "layers": "Sequential(\n  (0): Linear(in_features=11, out_features=128, bias=True)\n  (1): ReLU()\n  (2): Dropout(p=0.1, inplace=False)\n  (3): Linear(in_features=128, out_features=128, bias=True)\n  (4): ReLU()\n  (5): Dropout(p=0.1, inplace=False)\n  (6): Linear(in_features=128, out_features=1, bias=True)\n)"
+  },
+  {
+   "role": "unit",
+   "algorithm": "RandomForestClassifier",
+   "hyperparameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 3,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 300,
+    "oob_score": false,
+    "random_state": 0
+   },
+   "n_features_in": 284,
+   "n_classes": 6,
+   "trees": 300,
+   "tree_nodes": 100490,
+   "max_depth": 25
+  }
+ ],
+ "networks": {
+  "up": [
+   {
+    "tensor": "0.weight",
+    "shape": [
+     128,
+     30
+    ],
+    "count": 3840
+   },
+   {
+    "tensor": "0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "3.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "3.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "6.weight",
+    "shape": [
+     1,
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "6.bias",
+    "shape": [
+     1
+    ],
+    "count": 1
+   }
+  ],
+  "level": [
+   {
+    "tensor": "0.weight",
+    "shape": [
+     128,
+     11
+    ],
+    "count": 1408
+   },
+   {
+    "tensor": "0.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "3.weight",
+    "shape": [
+     128,
+     128
+    ],
+    "count": 16384
+   },
+   {
+    "tensor": "3.bias",
+    "shape": [
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "6.weight",
+    "shape": [
+     1,
+     128
+    ],
+    "count": 128
+   },
+   {
+    "tensor": "6.bias",
+    "shape": [
+     1
+    ],
+    "count": 1
+   }
+  ]
+ }
+}

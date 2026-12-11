@@ -1,0 +1,35 @@
+{
+ "estimators": [
+  {
+   "role": "selector.model",
+   "algorithm": "HistGradientBoostingClassifier",
+   "hyperparameters": {
+    "categorical_features": "from_dtype",
+    "class_weight": null,
+    "early_stopping": "auto",
+    "interaction_cst": null,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.05,
+    "loss": "log_loss",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 250,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 0,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1
+   },
+   "n_features_in": 77,
+   "n_iter": 250,
+   "n_classes": 8,
+   "trees": 2000,
+   "tree_nodes": 15134,
+   "max_depth": 7
+  }
+ ]
+}

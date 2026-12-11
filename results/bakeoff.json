@@ -1,0 +1,139 @@
+{
+ "algorithms": [
+  "Logistic regression",
+  "k-nearest neighbours",
+  "Support vector machine",
+  "Decision tree",
+  "Random forest",
+  "Extremely randomized trees",
+  "Histogram gradient boosting",
+  "LightGBM",
+  "MLP neural net",
+  "Convolutional net",
+  "Listwise ranker net",
+  "Graph neural net",
+  "Autoencoder / KDE",
+  "GAN"
+ ],
+ "rows": [
+  {
+   "step": "1 Repair",
+   "input": "3D",
+   "tried": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8,
+    11,
+    12
+   ],
+   "shipped": [
+    7
+   ]
+  },
+  {
+   "step": "2 Identity",
+   "input": "text",
+   "tried": [
+    0,
+    1,
+    4,
+    8,
+    9
+   ],
+   "shipped": [
+    5,
+    6
+   ]
+  },
+  {
+   "step": "3 Z-Sit",
+   "input": "3D",
+   "tried": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    8
+   ],
+   "shipped": [
+    4,
+    10
+   ]
+  },
+  {
+   "step": "4 Pins",
+   "input": "3D",
+   "tried": [
+    0,
+    4,
+    11
+   ],
+   "shipped": [
+    5,
+    6
+   ]
+  },
+  {
+   "step": "5 Front",
+   "input": "3D",
+   "tried": [
+    0,
+    1,
+    3,
+    4,
+    8
+   ],
+   "shipped": [
+    6
+   ]
+  },
+  {
+   "step": "6 Separate",
+   "input": "3D",
+   "tried": [
+    0,
+    4,
+    5
+   ],
+   "shipped": [
+    6
+   ]
+  },
+  {
+   "step": "7 Hitboxes",
+   "input": "3D",
+   "tried": "rules: one hull per pin",
+   "shipped": null
+  },
+  {
+   "step": "8 Pin functions",
+   "input": "text",
+   "tried": "rules: pin-name cascade",
+   "shipped": null
+  },
+  {
+   "step": "9 Footprint",
+   "input": "3D",
+   "tried": "rules: IPC-7351B + library",
+   "shipped": null
+  },
+  {
+   "step": "10 Color",
+   "input": "3D",
+   "tried": [
+    6,
+    11
+   ],
+   "shipped": [
+    0,
+    9,
+    13
+   ]
+  }
+ ],
+ "note": "about 115 trained bake-off models in total; 7 shipped (Steps 1-6 and 10). Steps 7-9 are rules on purpose."
+}

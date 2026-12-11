@@ -1,0 +1,217 @@
+{
+ "estimators": [
+  {
+   "role": "identity.text.hash",
+   "algorithm": "HashingVectorizer",
+   "hyperparameters": {
+    "alternate_sign": false,
+    "analyzer": "char_wb",
+    "binary": false,
+    "decode_error": "strict",
+    "dtype": "<type>",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": true,
+    "n_features": 65536,
+    "ngram_range": [
+     2,
+     5
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "stop_words": null,
+    "strip_accents": null,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null
+   },
+   "output_features": 65536
+  },
+  {
+   "role": "identity.text.tfidf",
+   "algorithm": "TfidfTransformer",
+   "hyperparameters": {
+    "norm": "l2",
+    "smooth_idf": true,
+    "sublinear_tf": false,
+    "use_idf": true
+   },
+   "n_features_in": 65536
+  },
+  {
+   "role": "identity.text.svd",
+   "algorithm": "TruncatedSVD",
+   "hyperparameters": {
+    "algorithm": "randomized",
+    "n_components": 192,
+    "n_iter": 5,
+    "n_oversamples": 10,
+    "power_iteration_normalizer": "auto",
+    "random_state": 0,
+    "tol": 0.0
+   },
+   "n_features_in": 65536,
+   "weights": 12582912
+  },
+  {
+   "role": "identity.heads.category.model",
+   "algorithm": "HistGradientBoostingClassifier",
+   "hyperparameters": {
+    "categorical_features": "from_dtype",
+    "class_weight": null,
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.05,
+    "loss": "log_loss",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 0.5,
+    "max_iter": 300,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 40,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 0,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1
+   },
+   "n_features_in": 336,
+   "n_iter": 300,
+   "n_classes": 80,
+   "trees": 24000,
+   "tree_nodes": 449026,
+   "max_depth": 14
+  },
+  {
+   "role": "identity.heads.package.model",
+   "algorithm": "HistGradientBoostingClassifier",
+   "hyperparameters": {
+    "categorical_features": "from_dtype",
+    "class_weight": null,
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.05,
+    "loss": "log_loss",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 0.5,
+    "max_iter": 300,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 40,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 0,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1
+   },
+   "n_features_in": 336,
+   "n_iter": 300,
+   "n_classes": 432,
+   "trees": 129600,
+   "tree_nodes": 967188,
+   "max_depth": 13
+  },
+  {
+   "role": "identity.heads.manufacturer.model",
+   "algorithm": "HistGradientBoostingClassifier",
+   "hyperparameters": {
+    "categorical_features": "from_dtype",
+    "class_weight": null,
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.05,
+    "loss": "log_loss",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 0.5,
+    "max_iter": 300,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 40,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 0,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1
+   },
+   "n_features_in": 336,
+   "n_iter": 300,
+   "n_classes": 2,
+   "trees": 300,
+   "tree_nodes": 8700,
+   "max_depth": 13
+  },
+  {
+   "role": "identity.tagger.model",
+   "algorithm": "ExtraTreesClassifier",
+   "hyperparameters": {
+    "bootstrap": false,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 400,
+    "oob_score": false,
+    "random_state": 0
+   },
+   "n_features_in": 36,
+   "n_classes": 2,
+   "trees": 400,
+   "tree_nodes": 1063074,
+   "max_depth": 43
+  },
+  {
+   "role": "identity.hasher",
+   "algorithm": "HashingVectorizer",
+   "hyperparameters": {
+    "alternate_sign": false,
+    "analyzer": "char",
+    "binary": false,
+    "decode_error": "strict",
+    "dtype": "<type>",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": false,
+    "n_features": 16384,
+    "ngram_range": [
+     1,
+     4
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "stop_words": null,
+    "strip_accents": null,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null
+   },
+   "output_features": 16384
+  },
+  {
+   "role": "identity.reducer",
+   "algorithm": "TruncatedSVD",
+   "hyperparameters": {
+    "algorithm": "randomized",
+    "n_components": 24,
+    "n_iter": 5,
+    "n_oversamples": 10,
+    "power_iteration_normalizer": "auto",
+    "random_state": 0,
+    "tol": 0.0
+   },
+   "n_features_in": 16384,
+   "weights": 393216
+  }
+ ]
+}
