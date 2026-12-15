@@ -77,10 +77,13 @@
   "name": "Separate",
   "model": "Histogram Gradient Boosting method selector + rule verifier",
   "metric": "first chosen method right (success@1)",
-  "score": 0.627,
-  "ci": null,
-  "n": 2164,
-  "test": "family-held-out 5-fold CV",
+  "score": 0.691,
+  "ci": [
+   0.631,
+   0.745
+  ],
+  "n": 249,
+  "test": "family-held-out 5-fold CV (249 parts, 183 families)",
   "harder": null,
   "harder_label": null
  },
